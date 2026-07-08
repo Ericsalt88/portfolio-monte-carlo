@@ -4,7 +4,6 @@ A vectorized, multi-method Monte Carlo engine for projecting the future value of
 
 This project runs the same portfolio through three different simulation engines and compares them side by side, so the model's own assumptions are tested rather than taken on faith.
 
-![Sample output](sample_output.png)
 *Illustrative example output (fan chart, terminal value distribution, drawdown distribution, correlation heatmap). Generated from demo data — see "Data source" below.*
 
 ## Why three engines
